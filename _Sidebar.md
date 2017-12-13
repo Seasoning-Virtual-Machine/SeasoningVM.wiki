@@ -19,3 +19,5 @@
 [[Choosing A Language]]
 
 [[Lexer and Parser]]
+
+[[Compiler or Interpreter]]
