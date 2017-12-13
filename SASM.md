@@ -5,7 +5,20 @@ SASM is the form of assembly code used on the Seasoning Virtual Machine. It simp
 The idea is to not use SASM. But then, this raises the question "Why does SASM exist?". SASM is a language that is used elsewhere to ease development and debugging.
 
 # So, why does SASM exist?
-SASM exists as a way ease early development of the virtual machine, as writing in SASM is a lot quicker than Binary. SASM is also the language that all languages written to work on the virtual machine should compile to, instead of directly to Binary.
+SASM exists as a way ease early development of the virtual machine, as writing in SASM is a lot quicker than Binary. SASM is also the language that all languages written to work on the virtual machine should compile to, instead of directly to Binary. Using SASM means that most of the code written in SASM and in languages above it should always work when compiled to Binary, even if the Binary values of the codes change - your program will be in SASM, and the virtual machine will handle the Binary conversion.
 
 # SASM OPCODE's
 Being an ASM language, SASM has quite a few OPCODE's to perform different actions.
+
+### Stack Modifications:
+- PUSH
+### Stack Movement:
+- JUMP
+### Arithmetic Operators:
+- ADD
+- SUB
+- MUL
+- DIV
+- MOD
+### Other:
+- HALT
