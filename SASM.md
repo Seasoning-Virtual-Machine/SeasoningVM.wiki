@@ -1,0 +1,1 @@
+SASM is the form of assembly code for the Seasoning Virtual Machine. It simply stands for "Seasoning Assembly".
