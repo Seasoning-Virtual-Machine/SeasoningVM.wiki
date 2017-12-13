@@ -1,7 +1,7 @@
 # What is SASM?
 SASM is the form of assembly code used on the Seasoning Virtual Machine. It simply stands for "Seasoning Assembly", and like all assembly languages, it's quite verbose to write in, very strict, and in this day and age, not the best language to write in.
 
-# Why use SASM?
+# Then why use SASM?
 The idea is to not use SASM. But then, this raises the question "Why does SASM exist?". SASM is a language that is used elsewhere to ease development and debugging.
 
 # So, why does SASM exist?
