@@ -13,14 +13,14 @@ Compiling to SASM means that most of the code written in SASM and in languages a
 Being an ASM language, SASM has quite a few OPCODE's to perform different actions.
 
 ### Stack Modifications:
-- PUSH - Pushes a value onto the stack.
+- `PUSH` - Pushes a value onto the stack.
 ### Stack Movement:
-- JUMP - Jumps to a location in the stack.
+- `JUMP` - Jumps to a location in the stack.
 ### Arithmetic Operators:
-- ADD - Adds the values in the stack.
-- SUB - Subtracts the values in the stack.
-- MUL - Multiplies the values in the stack.
-- DIV - Divides the values in the stack.
-- MOD - Finds the remainder of a division of the values in the stack.
+- `ADD` - Adds the values in the stack.
+- `SUB` - Subtracts the values in the stack.
+- `MUL` - Multiplies the values in the stack.
+- `DIV` - Divides the values in the stack.
+- `MOD` - Finds the remainder of a division of the values in the stack.
 ### Other:
-- HALT - Stops the program.
+- `HALT` - Stops the program.
