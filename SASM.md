@@ -6,3 +6,6 @@ The idea is to not use SASM. But then, this raises the question "Why does SASM e
 
 # So, why does SASM exist?
 SASM exists as a way ease early development of the virtual machine, as writing in SASM is a lot quicker than Binary. SASM is also the language that all languages written to work on the virtual machine should compile to, instead of directly to Binary.
+
+# SASM OPCODE's
+Being an ASM language, SASM has quite a few OPCODE's to perform different actions.
