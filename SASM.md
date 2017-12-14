@@ -24,3 +24,6 @@ Being an ASM language, SASM has quite a few OPCODE's to perform different action
 - `MOD` - Finds the remainder of a division of the values in the stack.
 ### Other:
 - `HALT` - Stops the program.
+
+# Writing SASM
+If you ever find that you need to write SASM or edit a piece of SASM code, it should be fairly easy, given that you know what each OPCODE does, and that you can read English. Though, it might be a nice idea to leave a few comments in your SASM for later, or for others, using a semi-colon to start the comments.
