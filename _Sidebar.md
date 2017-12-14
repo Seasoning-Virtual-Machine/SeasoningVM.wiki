@@ -10,6 +10,10 @@
 
 [[Choosing A Language]]
 
+[[Parser Tools]]
+
+[[Grammar]]
+
 [[Lexer and Parser]]
 
 [[Compiler or Interpreter]]
@@ -17,6 +21,10 @@
 [[Examining Syntax]]
 
 [[Choosing A Language]]
+
+[[Parser Tools]]
+
+[[Grammar]]
 
 [[Lexer and Parser]]
 
